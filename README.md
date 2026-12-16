@@ -1,4 +1,4 @@
-# Paloalto-security-study
+#security-study
 
 보안 엔지니어를 목표로 한 C·시스템 보안 자가학습 기록.
 gdb로 메모리를 직접 확인하며 기초부터 단계별로 학습합니다.

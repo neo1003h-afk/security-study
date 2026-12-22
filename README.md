@@ -1,12 +1,25 @@
-#security-study
+# 🔐 security-study
 
-보안 엔지니어를 목표로 한 C·시스템 보안 자가학습 기록.
-gdb로 메모리를 직접 확인하며 기초부터 단계별로 학습합니다.
+> 보안 엔지니어를 목표로 한 **자기주도 보안86 학습 기록**.
+> 개념 정리부터 실습, 분석 리포트까지 공부한 과정을 남깁니다.
 
-## 진행 상황
-- **Day 1 — 포인터:** 주소 ≠ 값, gdb로 메모리 확인 (`day01-pointer/`)
-- **Day 2 — 배열:** 연속 메모리, `x/` 명령으로 메모리 덤프 (`day02-array/`)
-- **Day 3 — 함수와 스택 프레임:** (예정)
+## 📚 학습 영역
+- **Reverse Engineering** — IDA · gdb 기반 바이너리 분석 기초
+- **C / System** — 포인터 · 메모리 구조 · 스택 · 디버깅
+- **Linux** — 리눅스마스터 2급 대비 & 시스템 이해
+- **Security Architecture** — 보안 솔루션 구조 분석 리포트 (Palo Alto SP3, Cortex XSIAM 등)
 
-## 환경
-Ubuntu(Docker) + gcc + gdb
+## 🗂 구성 (계획)
+| 폴더 | 내용 |
+|------|------|
+| `reversing/` | 리버싱 학습 정리 |
+| `c-system/`  | C 메모리·디버깅 실습 코드 |
+| `linux/`     | 리눅스 명령어·개념 정리 |
+| `reports/`   | 보안 기술 분석 리포트 |
+
+## 🔗 관련
+- 🧩 워게임/CTF 풀이 → `ctf-writeups`
+- 📝 학습 블로그 → [네이버 블로그](https://blog.naver.com/neo1003h)
+
+---
+매일 조금씩, 꾸준히 기록 중 🧱
